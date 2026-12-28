@@ -32,7 +32,14 @@ Senha: zabbix
 
 
 1. Host configurado e Agent ativo (ZBX verde)
+<img width="1537" height="162" alt="image" src="https://github.com/user-attachments/assets/57b35b53-9d4a-4509-ac89-097d61487cb4" />
+
 2. Coleta de métricas e gráficos
+<img width="1601" height="679" alt="image" src="https://github.com/user-attachments/assets/f0475898-d9d8-47de-88b8-cd637df0c3d8" />
+<img width="1578" height="585" alt="image" src="https://github.com/user-attachments/assets/9e1911b4-5338-4ad1-bed8-a348de2a6d49" />
+<img width="1591" height="711" alt="image" src="https://github.com/user-attachments/assets/345d274e-c2e8-4728-ada7-29767457c027" />
+
 3. Trigger personalizada e alerta em Problems
+<img width="1569" height="177" alt="image" src="https://github.com/user-attachments/assets/82d1db8b-e6e5-4be5-b046-0305cb991a7c" />
 
 Desenvolvido por Luís Henrique
